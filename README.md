@@ -2,11 +2,6 @@
 
 A p5.js and p5play collection-style arcade game where you move a catcher left and right using the arrow keys to catch falling buttons and reach 6 points before your score drops below zero.
 
-Demo -->
-
-<img width="347" height="285" alt="Screenshot2026-12-0312 55 59PM" src="https://github.com/user-attachments/assets/3fd48a7f-b444-4ba3-8806-6453ed0fa965" />
-
-
 ### Project Features
 This project includes:
 - **Falling Object Sprite:** Spawns at random horizontal positions (`random(30, width - 30)`) and falls at varying speeds (`random(1, 5)`).
