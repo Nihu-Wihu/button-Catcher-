@@ -3,7 +3,6 @@ html, body {
   padding: 0;
   height: 100%;
   background-color: #2b2118;
-  background-image: radial-gradient(circle, #463526 0%, #1f1710 100%);
   display: flex;
   justify-content: center;
   align-items: center;
