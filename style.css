@@ -2,9 +2,7 @@ html, body {
   margin: 0;
   padding: 0;
   height: 100%;
-  /* Warm wood-brown backdrop matching the tailor shop floor and desk */
   background-color: #2b2118;
-  /* Subtle warm radial glow behind the game */
   background-image: radial-gradient(circle, #463526 0%, #1f1710 100%);
   display: flex;
   justify-content: center;
@@ -13,12 +11,10 @@ html, body {
 
 canvas {
   display: block;
-  /* Creates the scalloped/stamp-edge white frame effect */
   padding: 10px;
   background-color: #fdfbf7;
   border: 6px dotted #fdfbf7;
   border-radius: 16px;
-  /* Soft inner stitched line + cozy drop shadow */
   outline: 2px dashed #d6c5b3;
   outline-offset: -8px;
   box-shadow: 0 14px 35px rgba(0, 0, 0, 0.55);
