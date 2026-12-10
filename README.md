@@ -2,6 +2,10 @@
 
 A p5.js and p5play collection-style arcade game where you move a catcher left and right using the arrow keys to catch falling buttons and reach 6 points before your score drops below zero.
 
+<img width="832" height="697" alt="image" src="https://github.com/user-attachments/assets/b8e3b06d-bc72-4816-af39-a75052718b0f" />
+
+DEMO --> https://nihu-wihu.github.io/button-Catcher-/
+
 ### Project Features
 This project includes:
 - **Falling Object Sprite:** Spawns at random horizontal positions (`random(30, width - 30)`) and falls at varying speeds (`random(1, 5)`).
