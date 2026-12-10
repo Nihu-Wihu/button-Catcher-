@@ -2,8 +2,7 @@ html, body {
   margin: 0;
   padding: 0;
   height: 100%;
-  background-color: #2b2118;
-  background-image: radial-gradient(circle, #463526 0%, #1f1710 100%);
+  background-color: #3b2d22;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -11,11 +10,6 @@ html, body {
 
 canvas {
   display: block;
-  padding: 14px;
-  background-color: #fdfbf7;
-  border: 14px solid transparent;
-  border-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' width='36' height='36' viewBox='0 0 36 36'%3E%3Cg fill='%23fdfbf7'%3E%3Ccircle cx='6' cy='6' r='5'/%3E%3Ccircle cx='18' cy='6' r='5'/%3E%3Ccircle cx='30' cy='6' r='5'/%3E%3Ccircle cx='6' cy='18' r='5'/%3E%3Ccircle cx='30' cy='18' r='5'/%3E%3Ccircle cx='6' cy='30' r='5'/%3E%3Ccircle cx='18' cy='30' r='5'/%3E%3Ccircle cx='30' cy='30' r='5'/%3E%3C/g%3E%3Cg fill='%233d2e22'%3E%3Ccircle cx='6' cy='6' r='1.8'/%3E%3Ccircle cx='18' cy='6' r='1.8'/%3E%3Ccircle cx='30' cy='6' r='1.8'/%3E%3Ccircle cx='6' cy='18' r='1.8'/%3E%3Ccircle cx='30' cy='18' r='1.8'/%3E%3Ccircle cx='6' cy='30' r='1.8'/%3E%3Ccircle cx='18' cy='30' r='1.8'/%3E%3Ccircle cx='30' cy='30' r='1.8'/%3E%3C/g%3E%3C/svg%3E") 12 round;
-  outline: 2px dashed #cbb49a;
-  outline-offset: -18px;
-  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.6));
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
 }
